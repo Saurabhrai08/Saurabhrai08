@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Saurabh Rai — AI/ML Developer" />
+<img src="./assets/banner.png" width="100%" alt="Saurabh Rai — AI/ML Developer" />
 
 [![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Developer;Computer+Vision+%26+NLP+Enthusiast;Building+Intelligent+Systems)](https://github.com/Saurabhrai08)
 
@@ -25,7 +25,7 @@ class Developer:
 
 | Project | Focus | Repository |
 | :--- | :--- | :---: |
-| **RetinaVision AI** | Retinal vessel segmentation and experimental glaucoma screening | [Explore](https://github.com/Saurabhrai08/RetinaVision-AI) |
+| **RetinaVision AI** | Retinal vessel segmentation and experimental glaucoma screening | [Code](https://github.com/Saurabhrai08/RetinaVision-AI) · [Live demo](https://retinavision-ai-v9ju.onrender.com) |
 | **UGC Act 2026 Sentiment Analysis** | Sentiment analysis of public discourse | [Explore](https://github.com/Saurabhrai08/Sentiment_analysis_UGC_ACT_2026) |
 | **Skin Cancer Detection** | Medical image classification | [Explore](https://github.com/Saurabhrai08/SkinCancerDetection) |
 
@@ -72,12 +72,17 @@ class Developer:
 
 ## 06 / Contribution activity
 
-<!-- After the snake workflow succeeds, uncomment the picture below.
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Saurabhrai08&bg_color=0d1117&color=22d3ee&line=818cf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+</div>
+
+## 07 / Contribution snake
+
+<!-- The workflow replaces the placeholder images on the main branch. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabhrai08/Saurabhrai08/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Saurabhrai08/Saurabhrai08/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animated GitHub contribution snake" src="./assets/github-contribution-grid-snake.svg" />
 </picture>
--->
 
 [View my GitHub contributions](https://github.com/Saurabhrai08)
 
@@ -90,3 +95,5 @@ class Developer:
 [Portfolio](https://portfolio-seven-mauve-50.vercel.app) · [GitHub](https://github.com/Saurabhrai08)
 
 </div>
+
+<p align="center"><img src="./assets/footer.png" width="100%" alt="Explore, learn, build, repeat" /></p>
