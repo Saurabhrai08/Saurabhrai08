@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="./assets/banner.png" width="100%" alt="Saurabh Rai — AI/ML Developer" />
 
 [![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Developer;Computer+Vision+%26+NLP+Enthusiast;Building+Intelligent+Systems)](https://github.com/Saurabhrai08)
